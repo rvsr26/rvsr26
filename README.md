@@ -16,16 +16,6 @@
 
 ---
 
-## 🎯 Technical Focus
-
-- **Backend Development** – APIs, databases, authentication, system logic  
-- **Machine Learning** – Python-based processing, image & data pipelines  
-- **Cloud & Platforms** – Firebase, Salesforce, deployment workflows  
-- **Frontend & Mobile** – React, Flutter, responsive UI design  
-- **DSA & Problem Solving** – Practicing via LeetCode (basic level)
-
----
-
 ## 🛠️ Tech Stack
 
 ### Programming Languages
