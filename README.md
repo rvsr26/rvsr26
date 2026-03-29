@@ -2,7 +2,6 @@
 
 🎓 **Computer Science Engineering Student (3rd Year)**  
 🏫 *Amrita Vishwa Vidyapeetham*  
-💻 Aspiring **SDE Intern | ML Engineer**  
 
 ---
 
