@@ -1,115 +1,102 @@
-# 👋 Hi, I’m Rajala Vishnu Sathwick
+# 👋 Hi, I'm Rajala Vishnu Sathwick
 
-🎓 **Computer Science Engineering Student (3rd Year)**  
-🏫 *Amrita Vishwa Vidyapeetham*  
+### 🎓 Computer Science & Engineering Student (3rd Year) | Full-Stack & AI/ML Developer
+🏫 **Amrita Vishwa Vidyapeetham**
 
 ---
 
 ## 🚀 About Me
 
-- 👨‍💻 CSE undergraduate with hands-on experience in **backend, ML, cloud, frontend, and embedded systems**
-- 🧠 Strong interest in **problem solving, scalable systems, and applied machine learning**
-- 🏗️ Built multiple **end-to-end projects** across web, mobile, embedded, and data domains
-- ☁️ Worked with **cloud platforms** including Firebase and Salesforce
-- 🧪 Enjoy applying **CS fundamentals** to real-world engineering problems
-- 🏁 Participated in **hackathons** and collaborative development
+- 👨‍💻 **Software Engineer** specializing in building highly scalable web architectures, real-time cooperative platforms, and secure, encrypted backend systems.
+- 🧠 **Areas of Focus:** Distributed systems, Applied AI/ML integrations, Web Security, and Real-time event communication.
+- 🏗️ **Hands-on builder:** Designed and deployed multiple end-to-end full-stack applications with user-centric micro-interactions and complex logic.
+- 🏁 **Collaborator:** Active participant in hackathons and open-source contributions.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Expertise
 
-### Programming Languages
-![Languages](https://skillicons.dev/icons?i=java,python,c,dart,javascript)
+### 💻 Programming Languages
+![Languages](https://img.shields.io/badge/Languages-Java%20%7C%20Python%20%7C%20C%2FC%2B%2B%20%7C%20JavaScript%20%7C%20TypeScript%20%7C%20Dart%20%7C%20SQL-blue?style=for-the-badge&logo=codeforces&logoColor=white)
 
-### Frontend & Mobile
-![Frontend](https://skillicons.dev/icons?i=react,flutter,html,css)
+### 🎨 Frontend & Mobile
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-### Backend & Databases
-![Backend](https://skillicons.dev/icons?i=nodejs,mysql,mongodb)
+### ⚙️ Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Cloud & Tools
-![Cloud](https://skillicons.dev/icons?i=firebase,linux,git,github)
-
----
-
-## 🚀 Featured Projects
-
-
-### 🍔 FoodHeaven – Full Stack Menu App
-**JavaScript • Firebase • Full Stack**  
-Responsive multi-cuisine ordering platform with cart management, sticky navigation, and secure Firebase authentication.
-
----
-
-### 🐾 FureverHome
-**Flutter • Mobile App**  
-Community-driven mobile application for pet adoption, animal welfare, and sharing pet stories.
+### ☁️ DevOps & Tools
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
+## 🚀 Featured Engineering Projects
 
-### 🏏 CricScore
-**Web Application**  
-Live cricket score tracking application with dynamic updates and clean UI.
+### 🌐 [Openly](https://github.com/rvsr26/Openly) — AI-Powered Professional Social Network
+**Next.js • FastAPI • MongoDB • Redis • WebSockets**
+- **AI-Powered Networking:** Integrated intelligent matching algorithm to connect users for knowledge sharing and professional community discussions.
+- **Low-Latency Messaging:** Designed and implemented a real-time messaging pipeline utilizing WebSockets.
+- **Caching & State:** Utilized Redis for active connection state tracking, session management, and caching.
 
----
-### 🔥 Fire Detection & Suppression System
-**C • Arduino • Embedded Systems**  
-Arduino-based system simulated in Tinkercad using temperature and smoke sensors to detect fire conditions and trigger safety actions.
+### 🍕 [CaMpusEats](https://github.com/rvsr26/CaMpusEats) — College Canteen Ordering & Payment Ecosystem
+**Next.js • Node.js • MongoDB • Tailwind CSS**
+- **Digital Wallet & Payments:** Engineered a secure virtual wallet system allowing students to make cashless food purchases.
+- **Real-Time Order Tracking:** Implemented live order state updates for student dashboards and canteen administration panels.
+- **Role-Based Workflow:** Distinct user portals designed for students to order food and canteen workers to manage preparation stages.
 
+### ✈️ [Tripify Enterprise](https://github.com/rvsr26/Tripify) — Collaborative AI Travel Planner
+**React • Node.js • MongoDB • LLM APIs**
+- **AI-Driven Itineraries:** Built custom prompt-generation pipelines to dynamically recommend travel itineraries based on budget and duration constraints.
+- **Collaborative Planning:** Enabled multi-user real-time session synchronization for planning group itineraries.
+- **Booking Integration:** Simulated flight and hotel checkout booking experiences with interactive UI states.
 
----
+### 🛡️ [Secure Record Management System](https://github.com/rvsr26/Secure-Record-Management-System-Role-Based-) — Cybersecurity-focused Encrypted Storage
+**Node.js • Express • MongoDB • Cryptography**
+- **Encrypted Document Storage:** Secured sensitive citizen records by implementing AES-256 encryption/decryption keys on files before storage.
+- **Role-Based Access Control (RBAC):** Strict authentication system ensuring that only authorized users (Citizen, Employee, Auditor, Admin) gain access to corresponding resource scopes.
+- **Audit Trails:** Built tamper-resistant logs of all read/write activities for compliance monitoring.
 
-### 🧠 LogSplitter
-**Python • MapReduce • Multiprocessing**  
-High-performance log analysis tool that processes large files using parallel computation for fast metric extraction.
+### 🛠️ [HomeServ](https://github.com/rvsr26/homeserv) — Hyperlocal Service Marketplace
+**Next.js • Node.js • MongoDB • Geolocation**
+- **Geo-Based Worker Dispatch:** Implemented geospatial query matching using MongoDB 2dsphere indexes to dispatch nearest professionals.
+- **Dynamic Pricing Engine:** Programmed pricing algorithms calculating rates based on task complexity, demand, and travel distance.
+- **Interactive Dashboards:** Created rich administrative and provider tracking panels for booking status.
 
----
-
-### 🖼️ Image Processing System
-**Python • NumPy • SciPy**  
-Modular CLI-based image processor using design patterns (Strategy), supporting filters like Gaussian Blur, Sepia, and undo functionality.
-
----
-
-### 🛡️ Defence Radar System
-**C • STM32 • Embedded Systems**  
-Real-time radar surveillance simulation using STM32 microcontroller for sensor acquisition and precision actuation.
-
----
-
-
-## 🧩 Data Science & ML Exposure
-
-- Image processing pipelines  
-- Data preprocessing & transformations  
-- Applied ML concepts through projects  
-- Exploring foundations of machine learning
-
----
-
-## 🧠 Competitive Programming
-
-- **LeetCode** – Basic level problem solving  
-- Focus on strengthening **DSA fundamentals**
+### 📅 [EventFlow](https://github.com/rvsr26/EventFlow) — Real-Time Booking & Event Management
+**React • TypeScript • Firebase • Tailwind CSS**
+- **HUD-style UI:** Created a sleek, responsive dark-mode heads-up display dashboard for booking tickets and viewing upcoming local events.
+- **Synchronized Seat Allocations:** Used Firebase Firestore's real-time listeners to broadcast live seat availability to concurrent users.
+- **Organizers Panel:** Built tools for host verification, event creation, attendee check-in, and sales statistics.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=rvsr26&show_icons=true&theme=tokyonight" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rvsr26&layout=compact&theme=tokyonight" />
 </p>
 
+---
+
+## 🔗 Let's Connect!
+
+- 🌐 **Portfolio Website:** [vishnusathwick.netlify.app](https://vishnusathwick.netlify.app/)
+- 📧 **Email:** vsrr2006@gmail.com
+- 💼 **GitHub Profile:** [github.com/rvsr26](https://github.com/rvsr26)
 
 ---
 
-## 🔗 Links & Contact
-
-- 💼 GitHub: https://github.com/rvsr26  
-- 📧 Email: vsrr2006@gmail.com
-- 🌐 Portfolio: (https://vishnusathwick.netlify.app/)  
-
----
-
-> **“Learn deeply, build practically, and improve continuously.”**
+> **"Learn deeply, build practically, and improve continuously."**
