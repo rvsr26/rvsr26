@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Rajala Vishnu Sathwick
 
-### 🎓 Computer Science & Engineering Student (3rd Year) | Full-Stack & AI/ML Developer
+### 🎓 Computer Science & Engineering Student (4th Year) | Full-Stack & AI/ML Developer
 🏫 **Amrita Vishwa Vidyapeetham**
 
 ---
