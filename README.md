@@ -78,25 +78,35 @@
 - **HUD-style UI:** Created a sleek, responsive dark-mode heads-up display dashboard for booking tickets and viewing upcoming local events.
 - **Synchronized Seat Allocations:** Used Firebase Firestore's real-time listeners to broadcast live seat availability to concurrent users.
 - **Organizers Panel:** Built tools for host verification, event creation, attendee check-in, and sales statistics.
-
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rvsr26&show_icons=true&theme=tokyonight" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rvsr26&layout=compact&theme=tokyonight" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rvsr26&theme=tokyonight" alt="GitHub Profile Summary" />
+</p>
+
+<p align="center">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rvsr26&theme=tokyonight" alt="Top Languages" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rvsr26&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 ---
 
-## 🔗 Let's Connect!
+## 🔗 Let's Connect
 
-- 🌐 **Portfolio Website:** [vishnusathwick.netlify.app](https://vishnusathwick.netlify.app/)
-- 📧 **Email:** vsrr2006@gmail.com
-- 💼 **GitHub Profile:** [github.com/rvsr26](https://github.com/rvsr26)
+<p align="center">
+  <a href="https://vishnusathwick.netlify.app/">
+    🌐 Portfolio
+  </a>
+  &nbsp;•&nbsp;
+  <a href="mailto:vsrr2006@gmail.com">
+    📧 Email
+  </a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/rvsr26">
+    💻 GitHub
+  </a>
+</p>
 
 ---
-
-> **"Learn deeply, build practically, and improve continuously."**
