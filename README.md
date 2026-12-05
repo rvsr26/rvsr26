@@ -1,112 +1,170 @@
-# 👋 Hi, I'm Rajala Vishnu Sathwick
+# Hi, I'm Rajala Vishnu Sathwick 👋
 
-### 🎓 Computer Science & Engineering Student (4th Year) | Full-Stack & AI/ML Developer
-🏫 **Amrita Vishwa Vidyapeetham**
+### Backend Software Engineer | Computer Science Student (2027)
+
+🎓 B.Tech Computer Science & Engineering — Amrita Vishwa Vidyapeetham, Coimbatore
+
+I'm a final-year Computer Science student interested in backend engineering, distributed systems, real-time applications and AI-integrated software.
+
+I enjoy building applications from the backend up — designing APIs, working with databases, implementing event-driven workflows and integrating AI capabilities into practical products.
+
+- 💻 Interested in Backend Engineering and Software Development
+- ⚙️ Experience building REST APIs, real-time systems and database-driven applications
+- 🧠 Exploring Distributed Systems, Applied AI and System Design
+- 🚀 Built and contributed to multiple end-to-end software projects
 
 ---
 
-## 🚀 About Me
+## 🛠️ Technical Skills
 
-- 👨‍💻 **Software Engineer** specializing in building highly scalable web architectures, real-time cooperative platforms, and secure, encrypted backend systems.
-- 🧠 **Areas of Focus:** Distributed systems, Applied AI/ML integrations, Web Security, and Real-time event communication.
-- 🏗️ **Hands-on builder:** Designed and deployed multiple end-to-end full-stack applications with user-centric micro-interactions and complex logic.
-- 🏁 **Collaborator:** Active participant in hackathons and open-source contributions.
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Backend & APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-6E56CF?style=flat-square)
+
+**Databases & Messaging**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-CC2927?style=flat-square)
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 ---
 
-## 🛠️ Technical Expertise
+## 💼 Experience
 
-### 💻 Programming Languages
-![Languages](https://img.shields.io/badge/Languages-Java%20%7C%20Python%20%7C%20C%2FC%2B%2B%20%7C%20JavaScript%20%7C%20TypeScript%20%7C%20Dart%20%7C%20SQL-blue?style=for-the-badge&logo=codeforces&logoColor=white)
+### Mobile/App Developer Intern — NavRasa IT Solutions
+**May 2026 – August 2026**
 
-### 🎨 Frontend & Mobile
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-### ⚙️ Backend & Databases
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### ☁️ DevOps & Tools
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- Contributed to mobile application development and implementation of application features.
+- Integrated frontend components with backend services.
+- Collaborated with developers to test, debug and improve application functionality.
+- Worked on Tripify Enterprise, a collaborative AI-powered travel planning platform.
 
 ---
 
 ## 🚀 Featured Engineering Projects
 
-### 🌐 [Openly](https://github.com/rvsr26/Openly) — AI-Powered Professional Social Network
-**Next.js • FastAPI • MongoDB • Redis • WebSockets**
-- **AI-Powered Networking:** Integrated intelligent matching algorithm to connect users for knowledge sharing and professional community discussions.
-- **Low-Latency Messaging:** Designed and implemented a real-time messaging pipeline utilizing WebSockets.
-- **Caching & State:** Utilized Redis for active connection state tracking, session management, and caching.
+### 1. ✈️ [Tripify Enterprise](https://github.com/rvsr26/Tripify)
+**Collaborative AI-Powered Travel Planning Platform**
 
-### 🍕 [CaMpusEats](https://github.com/rvsr26/CaMpusEats) — College Canteen Ordering & Payment Ecosystem
-**Next.js • Node.js • MongoDB • Tailwind CSS**
-- **Digital Wallet & Payments:** Engineered a secure virtual wallet system allowing students to make cashless food purchases.
-- **Real-Time Order Tracking:** Implemented live order state updates for student dashboards and canteen administration panels.
-- **Role-Based Workflow:** Distinct user portals designed for students to order food and canteen workers to manage preparation stages.
+`Flutter` `React` `Node.js` `MongoDB` `Gemini` `MCP` `SSE` `Socket.IO`
 
-### ✈️ [Tripify Enterprise](https://github.com/rvsr26/Tripify) — Collaborative AI Travel Planner
-**React • Node.js • MongoDB • LLM APIs**
-- **AI-Driven Itineraries:** Built custom prompt-generation pipelines to dynamically recommend travel itineraries based on budget and duration constraints.
-- **Collaborative Planning:** Enabled multi-user real-time session synchronization for planning group itineraries.
-- **Booking Integration:** Simulated flight and hotel checkout booking experiences with interactive UI states.
+- Developed a mobile application and web platform sharing a Node.js REST API.
+- Built AI-powered travel itinerary generation using Google Gemini with model fallback.
+- Integrated 23 MCP domain tools to expose travel planning capabilities to AI assistants.
+- Implemented real-time progress streaming using Server-Sent Events.
+- Developed collaborative trip planning, expense splitting and shared live-map functionality.
 
-### 🛡️ [Secure Record Management System](https://github.com/rvsr26/Secure-Record-Management-System-Role-Based-) — Cybersecurity-focused Encrypted Storage
-**Node.js • Express • MongoDB • Cryptography**
-- **Encrypted Document Storage:** Secured sensitive citizen records by implementing AES-256 encryption/decryption keys on files before storage.
-- **Role-Based Access Control (RBAC):** Strict authentication system ensuring that only authorized users (Citizen, Employee, Auditor, Admin) gain access to corresponding resource scopes.
-- **Audit Trails:** Built tamper-resistant logs of all read/write activities for compliance monitoring.
+### 2. 🛠️ [HomeServ](https://github.com/rvsr26/homeserv)
+**Hyperlocal Home Services Marketplace**
 
-### 🛠️ [HomeServ](https://github.com/rvsr26/homeserv) — Hyperlocal Service Marketplace
-**Next.js • Node.js • MongoDB • Geolocation**
-- **Geo-Based Worker Dispatch:** Implemented geospatial query matching using MongoDB 2dsphere indexes to dispatch nearest professionals.
-- **Dynamic Pricing Engine:** Programmed pricing algorithms calculating rates based on task complexity, demand, and travel distance.
-- **Interactive Dashboards:** Created rich administrative and provider tracking panels for booking status.
+`Next.js` `React Native` `Node.js` `MongoDB` `Redis` `BullMQ` `Razorpay`
 
-### 📅 [EventFlow](https://github.com/rvsr26/EventFlow) — Real-Time Booking & Event Management
-**React • TypeScript • Firebase • Tailwind CSS**
-- **HUD-style UI:** Created a sleek, responsive dark-mode heads-up display dashboard for booking tickets and viewing upcoming local events.
-- **Synchronized Seat Allocations:** Used Firebase Firestore's real-time listeners to broadcast live seat availability to concurrent users.
-- **Organizers Panel:** Built tools for host verification, event creation, attendee check-in, and sales statistics.
+- Developed a marketplace connecting customers with nearby service professionals.
+- Implemented geospatial worker matching using MongoDB 2dsphere indexes.
+- Integrated role-based authentication and payment workflows using Razorpay.
+- Implemented background processing with BullMQ and Redis.
+- Built customer, service-provider and administrative application workflows.
+
+### 3. 📊 [CricPulse AI](https://github.com/rvsr26/CricLy)
+**Real-Time Cricket Analytics Platform**
+
+`Python` `FastAPI` `React` `Apache Kafka` `Redis` `PostgreSQL` `XGBoost`
+
+- Developed a cricket analytics application with simulated ball-by-ball match updates.
+- Designed an event-driven match-processing pipeline using Apache Kafka.
+- Implemented REST APIs and real-time score updates using WebSockets.
+- Used Redis for live match state and PostgreSQL for persistent data.
+- Developed an experimental machine-learning component for win-probability analysis.
+
+### 4. 🌐 [Openly](https://github.com/rvsr26/Openly)
+**AI-Powered Professional Social Networking Platform**
+
+`Next.js` `FastAPI` `MongoDB` `Redis` `WebSockets`
+
+- Developed a professional networking platform for knowledge sharing and community discussions.
+- Integrated AI-assisted features for content and user discovery.
+- Implemented real-time messaging using WebSockets.
+- Used Redis for session management, connection state and caching.
+- Designed backend APIs using FastAPI and MongoDB.
+
+---
+
+## 🔧 Additional Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Secure Record Management](https://github.com/rvsr26/Secure-Record-Management-System-Role-Based-) | Encrypted document storage with role-based access control and audit logs | Node.js, Express, MongoDB, AES-256 |
+| [CampusEats](https://github.com/rvsr26/CaMpusEats) | College canteen ordering, digital wallet and order management platform | Next.js, Node.js, MongoDB |
+| [EventFlow](https://github.com/rvsr26/EventFlow) | Event booking platform with real-time seat availability and organiser dashboards | React, TypeScript, Firebase |
+
+---
+
+## 📚 Research & Academic Work
+
+### Multi-Protocol Cyber-Deception Framework with Language-Model Response Synthesis and Blockchain-Anchored Forensic Logging
+
+- Presented research at **I-SMAC 2026**.
+- September 2026.
+
+---
+
+## 🧠 Currently Improving
+
+- Data Structures and Algorithms
+- Distributed Systems and System Design
+- Backend Architecture and Database Optimisation
+- Cloud Infrastructure and Deployment
+
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rvsr26&theme=tokyonight" alt="GitHub Profile Summary" />
-</p>
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rvsr26&theme=tokyonight)
 
-<p align="center">
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rvsr26&theme=tokyonight" alt="Top Languages" />
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rvsr26&theme=tokyonight" alt="GitHub Stats" />
-</p>
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rvsr26&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rvsr26&theme=tokyonight)
 
 ---
 
-## 🔗 Let's Connect
+## 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://vishnusathwick.netlify.app/">
-    🌐 Portfolio
-  </a>
-  &nbsp;•&nbsp;
-  <a href="mailto:vsrr2006@gmail.com">
-    📧 Email
-  </a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/rvsr26">
-    💻 GitHub
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vishnusathwick.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vishnusathwick26)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rvsr26)
+
+📧 **Email:** rajalavishnureddy@gmail.com
 
 ---
+
+⭐ *I enjoy building practical software, solving engineering problems and continuously improving as a developer.*
